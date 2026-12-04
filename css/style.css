@@ -7,3 +7,12 @@ html, body{
     background-image: url(../images/frosft.jpg);
     background-size:cover;
 }
+
+.welcome{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:15px;
+    background-color:black;
+    color:white;
+}
